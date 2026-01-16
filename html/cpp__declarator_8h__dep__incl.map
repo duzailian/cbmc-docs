@@ -1,0 +1,105 @@
+<map id="/home/duzailian/workspace/tools/cbmc&#45;cbmc&#45;6.8.0/src/cpp/cpp_declarator.h" name="/home/duzailian/workspace/tools/cbmc&#45;cbmc&#45;6.8.0/src/cpp/cpp_declarator.h">
+<area shape="rect" id="Node000001" title="C++ Language Type Checking." alt="" coords="6760,5,6960,60"/>
+<area shape="rect" id="Node000002" href="$cpp__declaration_8h.html" title="C++ Language Type Checking." alt="" coords="6760,108,6960,163"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="6863,74,6863,108,6857,108,6857,74"/>
+<area shape="rect" id="Node000030" href="$cpp__typecheck_8cpp.html" title="C++ Language Type Checking." alt="" coords="6891,541,7091,595"/>
+<area shape="poly" id="edge55_Node000001_Node000030" title=" " alt="" coords="6794,69,6770,88,6750,110,6730,141,6720,169,6717,199,6716,237,6716,342,6721,378,6735,410,6756,440,6783,466,6814,488,6847,508,6912,538,6910,543,6844,513,6811,493,6780,470,6752,443,6730,413,6716,379,6711,342,6711,237,6711,198,6715,168,6726,139,6746,106,6767,84,6791,65"/>
+<area shape="rect" id="Node000048" href="$cpp__declarator_8cpp.html" title="C++ Language Type Checking." alt="" coords="6984,108,7184,163"/>
+<area shape="poly" id="edge54_Node000001_Node000048" title=" " alt="" coords="6932,63,7027,106,7025,110,6930,68"/>
+<area shape="rect" id="Node000003" href="$cpp__convert__type_8cpp.html" title="C++ Language Type Conversion." alt="" coords="6751,211,6969,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="6863,176,6863,211,6857,211,6857,176"/>
+<area shape="rect" id="Node000004" href="$cpp__declaration_8cpp.html" title="C++ Language Type Checking." alt="" coords="6994,211,7201,265"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="6935,166,7037,208,7034,213,6933,170"/>
+<area shape="rect" id="Node000005" href="$cpp__declarator__converter_8h.html" title="C++ Language Type Checking." alt="" coords="661,416,861,485"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="6746,145,862,447,862,442,6746,140"/>
+<area shape="rect" id="Node000011" href="$cpp__item_8h.html" title="C++ Language Type Checking." alt="" coords="7225,211,7425,265"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="6974,160,7214,208,7226,211,7225,216,7213,213,6973,166"/>
+<area shape="rect" id="Node000006" href="$cpp__declarator__converter_8cpp.html" title="C++ Language Type Checking." alt="" coords="5,533,205,603"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="648,467,447,494,332,513,218,536,207,539,205,533,217,531,331,508,446,489,647,462"/>
+<area shape="rect" id="Node000007" href="$cpp__typecheck__code_8cpp.html" title="C++ Language Type Checking." alt="" coords="230,541,469,595"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="649,486,444,543,442,538,647,481"/>
+<area shape="rect" id="Node000008" href="$cpp__typecheck__compound__type_8cpp.html" title="C++ Language Type Checking." alt="" coords="493,533,741,603"/>
+<area shape="poly" id="edge7_Node000005_Node000008" title=" " alt="" coords="710,496,661,535,658,531,707,492"/>
+<area shape="rect" id="Node000009" href="$cpp__typecheck__declaration_8cpp.html" title="C++ Language Type Checking." alt="" coords="765,541,1045,595"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="816,492,874,539,871,543,812,496"/>
+<area shape="rect" id="Node000010" href="$cpp__typecheck__template_8cpp.html" title="C++ Language Type Checking." alt="" coords="1069,541,1336,595"/>
+<area shape="poly" id="edge9_Node000005_Node000010" title=" " alt="" coords="875,479,1103,538,1102,543,874,484"/>
+<area shape="rect" id="Node000012" href="$cpp__parse__tree_8h.html" title="C++ Parser." alt="" coords="7225,313,7425,368"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="7328,279,7328,313,7323,313,7323,279"/>
+<area shape="rect" id="Node000013" href="$cpp__language_8h.html" title="C++ Language Module." alt="" coords="8163,423,8363,478"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="7439,352,8163,435,8162,440,7439,358"/>
+<area shape="rect" id="Node000021" href="$cpp__parse__tree_8cpp.html" title="C++ Parser." alt="" coords="7112,423,7315,478"/>
+<area shape="poly" id="edge20_Node000012_Node000021" title=" " alt="" coords="7290,380,7243,425,7239,421,7286,376"/>
+<area shape="rect" id="Node000022" href="$cpp__parser_8h.html" title="C++ Parser." alt="" coords="7339,423,7539,478"/>
+<area shape="poly" id="edge21_Node000012_Node000022" title=" " alt="" coords="7365,376,7413,421,7409,425,7361,380"/>
+<area shape="rect" id="Node000025" href="$cpp__typecheck_8h.html" title="C++ Language Type Checking." alt="" coords="3697,423,3897,478"/>
+<area shape="poly" id="edge25_Node000012_Node000025" title=" " alt="" coords="7212,348,3898,449,3897,444,7211,343"/>
+<area shape="rect" id="Node000014" href="$cbmc__languages_8cpp.html" title="Language Registration." alt="" coords="8968,541,9192,595"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="8376,458,8642,484,8800,504,8957,531,8990,538,8989,543,8955,536,8799,510,8642,489,8376,463"/>
+<area shape="rect" id="Node000015" href="$cpp__language_8cpp.html" title="C++ Language Module." alt="" coords="7115,541,7315,595"/>
+<area shape="poly" id="edge14_Node000013_Node000015" title=" " alt="" coords="8149,457,7987,464,7781,478,7554,501,7327,536,7296,543,7294,538,7326,531,7553,496,7781,472,7987,459,8149,452"/>
+<area shape="rect" id="Node000016" href="$goto__analyzer__languages_8cpp.html" title="Language Registration." alt="" coords="7787,533,7987,603"/>
+<area shape="poly" id="edge15_Node000013_Node000016" title=" " alt="" coords="8165,484,7988,539,7986,534,8164,479"/>
+<area shape="rect" id="Node000017" href="$goto__cc__languages_8cpp.html" title="Language Registration." alt="" coords="8011,541,8263,595"/>
+<area shape="poly" id="edge16_Node000013_Node000017" title=" " alt="" coords="8226,489,8168,542,8164,538,8222,485"/>
+<area shape="rect" id="Node000018" href="$goto__diff__languages_8cpp.html" title="Language Registration." alt="" coords="8288,533,8488,603"/>
+<area shape="poly" id="edge17_Node000013_Node000018" title=" " alt="" coords="8303,485,8353,531,8349,535,8299,489"/>
+<area shape="rect" id="Node000019" href="$goto__instrument__languages_8cpp.html" title="Language Registration." alt="" coords="8513,533,8714,603"/>
+<area shape="poly" id="edge18_Node000013_Node000019" title=" " alt="" coords="8356,480,8513,531,8511,536,8354,485"/>
+<area shape="rect" id="Node000020" href="$goto__synthesizer__languages_8cpp.html" title="Language Registration." alt="" coords="8739,533,8944,603"/>
+<area shape="poly" id="edge19_Node000013_Node000020" title=" " alt="" coords="8377,466,8543,493,8727,531,8739,534,8738,539,8726,536,8542,499,8376,471"/>
+<area shape="poly" id="edge22_Node000022_Node000015" title=" " alt="" coords="7377,487,7267,543,7264,538,7375,482"/>
+<area shape="rect" id="Node000023" href="$cpp__parser_8cpp.html" title="C++ Parser." alt="" coords="7563,541,7763,595"/>
+<area shape="poly" id="edge23_Node000022_Node000023" title=" " alt="" coords="7503,482,7613,538,7610,543,7500,487"/>
+<area shape="rect" id="Node000024" href="$parse_8cpp.html" title="C++ Language Parsing." alt="" coords="7339,541,7539,595"/>
+<area shape="poly" id="edge24_Node000022_Node000024" title=" " alt="" coords="7441,492,7441,540,7436,540,7436,492"/>
+<area shape="poly" id="edge27_Node000025_Node000006" title=" " alt="" coords="3684,455,2950,462,1867,477,1317,488,826,501,443,517,308,526,218,536,206,538,205,533,217,531,307,521,443,512,825,496,1316,482,1867,471,2950,457,3684,450"/>
+<area shape="poly" id="edge34_Node000025_Node000007" title=" " alt="" coords="3683,456,2998,465,1998,482,1041,506,689,520,482,536,442,543,441,538,481,531,689,515,1041,500,1998,477,2998,460,3683,451"/>
+<area shape="poly" id="edge35_Node000025_Node000008" title=" " alt="" coords="3684,454,3105,456,2257,466,1810,476,1389,490,1027,510,877,522,754,536,742,538,741,532,753,531,877,517,1027,505,1389,485,1810,470,2257,460,3105,451,3684,449"/>
+<area shape="poly" id="edge38_Node000025_Node000009" title=" " alt="" coords="3684,455,3157,460,2397,472,1999,483,1624,497,1301,514,1058,536,1012,543,1012,538,1057,531,1301,509,1624,491,1998,478,2397,467,3157,455,3684,450"/>
+<area shape="poly" id="edge50_Node000025_Node000010" title=" " alt="" coords="3683,456,3206,461,2531,475,2179,485,1848,499,1564,515,1348,536,1305,543,1305,538,1348,531,1563,510,1848,493,2179,480,2531,469,3206,456,3683,450"/>
+<area shape="poly" id="edge31_Node000025_Node000015" title=" " alt="" coords="3911,450,4595,458,5591,473,6546,497,6896,513,7020,521,7103,531,7137,538,7136,543,7102,536,7020,527,6896,518,6545,503,5591,479,4594,463,3911,456"/>
+<area shape="rect" id="Node000026" href="$cpp__constructor_8cpp.html" title="C++ Language Type Checking." alt="" coords="1608,541,1813,595"/>
+<area shape="poly" id="edge26_Node000025_Node000026" title=" " alt="" coords="3684,456,3290,462,2754,475,2476,486,2217,499,1994,516,1826,536,1792,543,1791,538,1825,531,1994,510,2217,494,2476,480,2753,470,3290,456,3683,450"/>
+<area shape="rect" id="Node000027" href="$cpp__destructor_8cpp.html" title="C++ Language Type Checking." alt="" coords="1837,541,2037,595"/>
+<area shape="poly" id="edge28_Node000025_Node000027" title=" " alt="" coords="3683,456,3331,464,2859,478,2391,502,2197,517,2050,536,2017,543,2016,538,2049,531,2196,512,2391,496,2859,473,3331,458,3683,451"/>
+<area shape="rect" id="Node000028" href="$cpp__instantiate__template_8cpp.html" title="C++ Language Type Checking." alt="" coords="2061,533,2261,603"/>
+<area shape="poly" id="edge29_Node000025_Node000028" title=" " alt="" coords="3683,457,3372,466,2965,482,2565,505,2399,519,2274,536,2262,538,2261,533,2273,531,2399,514,2565,500,2965,477,3372,461,3683,452"/>
+<area shape="rect" id="Node000029" href="$cpp__is__pod_8cpp.html" title="C++ Language Type Checking." alt="" coords="2285,541,2485,595"/>
+<area shape="poly" id="edge30_Node000025_Node000029" title=" " alt="" coords="3684,458,3415,469,3073,486,2740,508,2602,521,2498,536,2466,543,2464,538,2497,531,2602,516,2740,503,3073,480,3415,464,3683,453"/>
+<area shape="poly" id="edge32_Node000025_Node000030" title=" " alt="" coords="3911,451,4553,459,5479,475,6363,499,6687,514,6879,531,6913,538,6912,543,6878,536,6687,519,6363,504,5479,480,4553,464,3911,456"/>
+<area shape="rect" id="Node000031" href="$cpp__typecheck__bases_8cpp.html" title="C++ Language Type Checking." alt="" coords="2509,541,2755,595"/>
+<area shape="poly" id="edge33_Node000025_Node000031" title=" " alt="" coords="3684,458,3507,465,3278,479,3023,502,2767,536,2730,543,2729,538,2766,531,3022,497,3277,474,3506,460,3684,452"/>
+<area shape="rect" id="Node000032" href="$cpp__typecheck__constructor_8cpp.html" title="C++ Language Type Checking." alt="" coords="2779,541,3058,595"/>
+<area shape="poly" id="edge36_Node000025_Node000032" title=" " alt="" coords="3684,464,3404,491,3237,511,3071,536,3032,543,3031,538,3070,531,3237,506,3404,486,3683,458"/>
+<area shape="rect" id="Node000033" href="$cpp__typecheck__conversions_8cpp.html" title="C++ Language Type Checking." alt="" coords="3083,541,3368,595"/>
+<area shape="poly" id="edge37_Node000025_Node000033" title=" " alt="" coords="3685,476,3381,536,3346,543,3345,538,3379,531,3684,471"/>
+<area shape="rect" id="Node000034" href="$cpp__typecheck__destructor_8cpp.html" title="C++ Language Type Checking." alt="" coords="3392,541,3664,595"/>
+<area shape="poly" id="edge39_Node000025_Node000034" title=" " alt="" coords="3725,486,3590,543,3588,538,3722,481"/>
+<area shape="rect" id="Node000035" href="$cpp__typecheck__enum__type_8cpp.html" title="C++ Language Type Checking." alt="" coords="3689,533,3906,603"/>
+<area shape="poly" id="edge40_Node000025_Node000035" title=" " alt="" coords="3800,491,3800,533,3795,533,3795,491"/>
+<area shape="rect" id="Node000036" href="$cpp__typecheck__expr_8cpp.html" title="C++ Language Type Checking." alt="" coords="3931,541,4165,595"/>
+<area shape="poly" id="edge41_Node000025_Node000036" title=" " alt="" coords="3868,481,3992,538,3990,543,3865,486"/>
+<area shape="rect" id="Node000037" href="$cpp__typecheck__fargs_8cpp.html" title="C++ Language Type Checking." alt="" coords="4189,541,4429,595"/>
+<area shape="poly" id="edge42_Node000025_Node000037" title=" " alt="" coords="3911,473,4178,531,4208,538,4207,543,4177,536,3910,478"/>
+<area shape="rect" id="Node000038" href="$cpp__typecheck__function_8cpp.html" title="C++ Language Type Checking." alt="" coords="4454,541,4714,595"/>
+<area shape="poly" id="edge43_Node000025_Node000038" title=" " alt="" coords="3911,460,4156,488,4299,508,4442,531,4478,538,4477,543,4441,536,4298,513,4155,493,3911,465"/>
+<area shape="rect" id="Node000039" href="$cpp__typecheck__initializer_8cpp.html" title="C++ Language Type Checking." alt="" coords="4739,541,5005,595"/>
+<area shape="poly" id="edge44_Node000025_Node000039" title=" " alt="" coords="3911,454,4275,479,4500,501,4726,531,4766,538,4765,543,4725,536,4499,506,4274,484,3911,460"/>
+<area shape="rect" id="Node000040" href="$cpp__typecheck__linkage__spec_8cpp.html" title="C++ Language Type Checking." alt="" coords="5029,533,5256,603"/>
+<area shape="poly" id="edge45_Node000025_Node000040" title=" " alt="" coords="3912,450,4119,454,4395,466,4705,490,4863,508,5018,531,5030,533,5029,538,5017,536,4863,514,4705,496,4395,471,4119,459,3912,455"/>
+<area shape="rect" id="Node000041" href="$cpp__typecheck__method__bodies_8cpp.html" title="C++ Language Type Checking." alt="" coords="5281,533,5511,603"/>
+<area shape="poly" id="edge46_Node000025_Node000041" title=" " alt="" coords="3911,453,4212,463,4603,480,4988,503,5147,516,5268,531,5281,533,5280,538,5268,536,5147,521,4987,508,4603,485,4212,468,3911,458"/>
+<area shape="rect" id="Node000042" href="$cpp__typecheck__namespace_8cpp.html" title="C++ Language Type Checking." alt="" coords="5536,541,5819,595"/>
+<area shape="poly" id="edge47_Node000025_Node000042" title=" " alt="" coords="3911,448,4195,449,4595,459,4821,470,5055,484,5292,504,5523,531,5568,538,5567,543,5522,536,5291,510,5055,490,4820,475,4594,465,4195,455,3911,454"/>
+<area shape="rect" id="Node000043" href="$cpp__typecheck__resolve_8cpp.html" title="C++ Language Type Checking." alt="" coords="5843,541,6098,595"/>
+<area shape="poly" id="edge48_Node000025_Node000043" title=" " alt="" coords="3911,451,4315,459,4869,474,5425,497,5656,513,5831,531,5872,538,5871,543,5830,536,5655,518,5424,503,4869,479,4314,464,3911,456"/>
+<area shape="rect" id="Node000044" href="$cpp__typecheck__static__assert_8cpp.html" title="C++ Language Type Checking." alt="" coords="6123,533,6339,603"/>
+<area shape="poly" id="edge49_Node000025_Node000044" title=" " alt="" coords="3911,450,4364,454,5000,466,5331,477,5641,491,5908,508,6110,531,6123,533,6122,538,6109,536,5907,514,5641,496,5331,482,5000,472,4364,460,3911,455"/>
+<area shape="rect" id="Node000045" href="$cpp__typecheck__type_8cpp.html" title="C++ Language Type Checking." alt="" coords="6363,541,6599,595"/>
+<area shape="poly" id="edge51_Node000025_Node000045" title=" " alt="" coords="3911,450,4406,453,5112,465,5481,476,5827,489,6126,508,6351,531,6390,538,6389,543,6350,536,6125,513,5827,495,5481,481,5112,471,4406,459,3911,455"/>
+<area shape="rect" id="Node000046" href="$cpp__typecheck__using_8cpp.html" title="C++ Language Type Checking." alt="" coords="6624,541,6867,595"/>
+<area shape="poly" id="edge52_Node000025_Node000046" title=" " alt="" coords="3911,449,4451,452,5232,463,5642,473,6028,487,6360,506,6611,531,6651,538,6650,543,6610,536,6360,512,6027,493,5642,478,5232,468,4451,457,3911,455"/>
+<area shape="rect" id="Node000047" href="$cpp__typecheck__virtual__table_8cpp.html" title="C++ Language Type Checking." alt="" coords="1361,533,1583,603"/>
+<area shape="poly" id="edge53_Node000025_Node000047" title=" " alt="" coords="3683,455,3249,461,2646,474,2333,484,2040,498,1787,515,1596,536,1584,538,1583,533,1596,531,1787,510,2039,493,2333,479,2646,469,3249,455,3683,450"/>
+</map>

@@ -1,0 +1,91 @@
+<map id="/home/duzailian/workspace/tools/cbmc&#45;cbmc&#45;6.8.0/src/util/parser.h" name="/home/duzailian/workspace/tools/cbmc&#45;cbmc&#45;6.8.0/src/util/parser.h">
+<area shape="rect" id="Node000001" title="Parser utilities." alt="" coords="1805,5,2005,60"/>
+<area shape="rect" id="Node000002" href="$java__bytecode__parser_8cpp.html" title=" " alt="" coords="5,108,205,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1791,38,1451,45,999,58,551,80,365,94,224,111,206,114,205,109,224,105,365,89,550,74,998,53,1451,40,1791,33"/>
+<area shape="rect" id="Node000003" href="$ansi__c__parser_8h.html" title=" " alt="" coords="1063,115,1263,170"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1792,53,1263,129,1263,124,1792,48"/>
+<area shape="rect" id="Node000008" href="$cpp__parser_8h.html" title="C++ Parser." alt="" coords="1041,350,1241,405"/>
+<area shape="poly" id="edge20_Node000001_Node000008" title=" " alt="" coords="1792,41,1418,61,1180,77,934,97,700,122,499,152,416,169,348,187,299,207,270,227,259,244,255,260,259,276,270,293,284,302,308,311,380,327,478,340,592,351,836,365,1041,371,1041,377,835,370,592,356,477,346,379,333,306,317,281,307,266,297,254,279,250,260,254,242,266,223,296,202,347,182,415,164,498,147,700,117,934,92,1179,71,1417,55,1791,36"/>
+<area shape="rect" id="Node000015" href="$preprocessor__line_8cpp.html" title="ANSI&#45;C Language Conversion." alt="" coords="1581,108,1781,177"/>
+<area shape="poly" id="edge16_Node000001_Node000015" title=" " alt="" coords="1839,69,1752,110,1750,105,1837,64"/>
+<area shape="rect" id="Node000016" href="$assembler__parser_8h.html" title=" " alt="" coords="1805,108,2005,177"/>
+<area shape="poly" id="edge17_Node000001_Node000016" title=" " alt="" coords="1908,74,1908,108,1903,108,1903,74"/>
+<area shape="rect" id="Node000019" href="$json__parser_8h.html" title=" " alt="" coords="3212,115,3412,170"/>
+<area shape="poly" id="edge21_Node000001_Node000019" title=" " alt="" coords="2019,40,3212,131,3211,136,2019,45"/>
+<area shape="rect" id="Node000036" href="$statement__list__parser_8h.html" title="Statement List Language Parser." alt="" coords="4122,108,4334,177"/>
+<area shape="poly" id="edge39_Node000001_Node000036" title=" " alt="" coords="2019,37,4122,134,4122,139,2019,42"/>
+<area shape="rect" id="Node000039" href="$parser_8cpp.html" title=" " alt="" coords="4357,115,4557,170"/>
+<area shape="poly" id="edge42_Node000001_Node000039" title=" " alt="" coords="2019,31,2495,32,3168,40,3519,49,3848,63,4132,81,4249,92,4346,105,4380,113,4378,118,4345,111,4248,98,4131,86,3848,68,3519,55,3168,45,2495,37,2019,36"/>
+<area shape="rect" id="Node000040" href="$xml__parser_8h.html" title=" " alt="" coords="5396,115,5596,170"/>
+<area shape="poly" id="edge43_Node000001_Node000040" title=" " alt="" coords="2020,34,3063,61,4569,105,5396,135,5396,140,4569,111,3063,67,2019,40"/>
+<area shape="rect" id="Node000004" href="$ansi__c__internal__additions_8cpp.html" title=" " alt="" coords="280,225,480,295"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1049,155,793,180,642,201,493,228,481,230,480,225,491,223,641,196,792,175,1049,149"/>
+<area shape="rect" id="Node000005" href="$ansi__c__language_8cpp.html" title=" " alt="" coords="504,233,731,287"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="1050,166,903,194,743,228,713,235,712,230,742,223,902,189,1049,161"/>
+<area shape="rect" id="Node000006" href="$ansi__c__parser_8cpp.html" title=" " alt="" coords="755,233,962,287"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="1082,177,929,235,927,230,1080,172"/>
+<area shape="rect" id="Node000007" href="$builtin__factory_8cpp.html" title=" " alt="" coords="987,233,1197,287"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="1142,183,1110,234,1106,231,1137,180"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="1192,181,1212,225,1219,260,1212,296,1195,326,1173,352,1169,348,1191,323,1207,294,1214,260,1207,226,1187,183"/>
+<area shape="rect" id="Node000012" href="$cpp__token__buffer_8h.html" title="C++ Parser: Token Buffer." alt="" coords="1272,233,1472,287"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="1223,174,1326,230,1323,235,1221,179"/>
+<area shape="rect" id="Node000014" href="$contracts__wrangler_8cpp.html" title="Parse and annotate contracts." alt="" coords="2029,343,2248,412"/>
+<area shape="poly" id="edge15_Node000003_Node000014" title=" " alt="" coords="1277,151,1328,161,1382,175,1436,196,1486,223,1503,241,1511,260,1520,277,1536,292,1574,309,1626,323,1756,346,1900,360,2029,369,2029,374,1899,366,1755,351,1624,329,1572,314,1533,297,1515,280,1506,262,1498,244,1482,227,1434,200,1381,180,1327,166,1276,156"/>
+<area shape="rect" id="Node000009" href="$cpp__language_8cpp.html" title="C++ Language Module." alt="" coords="856,467,1056,522"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="1089,414,1000,469,997,465,1087,409"/>
+<area shape="rect" id="Node000010" href="$cpp__parser_8cpp.html" title="C++ Parser." alt="" coords="1080,467,1280,522"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="1157,417,1174,466,1169,468,1152,419"/>
+<area shape="rect" id="Node000011" href="$parse_8cpp.html" title="C++ Language Parsing." alt="" coords="1379,467,1579,522"/>
+<area shape="poly" id="edge10_Node000008_Node000011" title=" " alt="" coords="1232,407,1403,465,1401,470,1230,412"/>
+<area shape="poly" id="edge12_Node000012_Node000008" title=" " alt="" coords="1309,296,1195,352,1193,347,1306,291"/>
+<area shape="poly" id="edge14_Node000012_Node000011" title=" " alt="" coords="1446,293,1472,314,1493,341,1503,374,1504,408,1499,440,1491,468,1486,466,1494,439,1499,408,1498,375,1488,344,1469,318,1442,297"/>
+<area shape="rect" id="Node000013" href="$cpp__token__buffer_8cpp.html" title="C++ Parser: Token Buffer." alt="" coords="1265,350,1479,405"/>
+<area shape="poly" id="edge13_Node000012_Node000013" title=" " alt="" coords="1375,301,1375,350,1369,350,1369,301"/>
+<area shape="rect" id="Node000017" href="$assembler__parser_8cpp.html" title=" " alt="" coords="1805,225,2005,295"/>
+<area shape="poly" id="edge18_Node000016_Node000017" title=" " alt="" coords="1908,191,1908,225,1903,225,1903,191"/>
+<area shape="rect" id="Node000018" href="$remove__asm_8cpp.html" title="Remove &#39;asm&#39; statements by compiling them into suitable standard goto program instructions." alt="" coords="1547,233,1781,287"/>
+<area shape="poly" id="edge19_Node000016_Node000018" title=" " alt="" coords="1824,186,1720,235,1718,230,1821,181"/>
+<area shape="rect" id="Node000020" href="$java__bytecode__language_8cpp.html" title=" " alt="" coords="4110,225,4325,295"/>
+<area shape="poly" id="edge22_Node000019_Node000020" title=" " alt="" coords="3426,147,3731,172,3915,193,4098,223,4110,225,4109,230,4097,228,3914,199,3730,177,3426,152"/>
+<area shape="rect" id="Node000021" href="$java__class__loader__limit_8cpp.html" title="limit class path loading" alt="" coords="4349,225,4555,295"/>
+<area shape="poly" id="edge23_Node000019_Node000021" title=" " alt="" coords="3426,143,3603,149,3830,162,4083,186,4211,202,4336,223,4349,225,4348,230,4336,228,4210,208,4082,191,3830,168,3602,154,3426,148"/>
+<area shape="rect" id="Node000022" href="$crangler__parse__options_8cpp.html" title="CRANGLER Command Line Option Processing." alt="" coords="4580,225,4783,295"/>
+<area shape="poly" id="edge24_Node000019_Node000022" title=" " alt="" coords="3426,146,4014,174,4334,196,4466,209,4567,223,4580,225,4579,230,4566,228,4466,214,4334,201,4014,179,3425,151"/>
+<area shape="rect" id="Node000023" href="$taint__parser_8cpp.html" title="Taint Parser." alt="" coords="2029,225,2229,295"/>
+<area shape="poly" id="edge25_Node000019_Node000023" title=" " alt="" coords="3198,147,3014,152,2775,165,2509,189,2374,206,2242,228,2230,230,2229,225,2241,223,2373,201,2508,184,2775,160,3014,147,3198,142"/>
+<area shape="rect" id="Node000024" href="$linker__script__merge_8cpp.html" title=" " alt="" coords="2253,225,2453,295"/>
+<area shape="poly" id="edge26_Node000019_Node000024" title=" " alt="" coords="3198,151,3051,159,2868,173,2666,196,2466,228,2454,230,2453,225,2465,223,2666,190,2867,168,3051,153,3198,145"/>
+<area shape="rect" id="Node000025" href="$memory__snapshot__harness__generator_8cpp.html" title=" " alt="" coords="2477,225,2720,295"/>
+<area shape="poly" id="edge27_Node000019_Node000025" title=" " alt="" coords="3199,159,2982,187,2732,228,2721,230,2720,225,2732,223,2981,182,3198,154"/>
+<area shape="rect" id="Node000026" href="$contracts__wrangler_8h.html" title="Parse and annotate contracts." alt="" coords="2744,225,2963,295"/>
+<area shape="poly" id="edge28_Node000019_Node000026" title=" " alt="" coords="3199,173,2975,228,2964,231,2962,226,2974,223,3198,168"/>
+<area shape="rect" id="Node000031" href="$restrict__function__pointers_8cpp.html" title=" " alt="" coords="2987,225,3187,295"/>
+<area shape="poly" id="edge34_Node000019_Node000031" title=" " alt="" coords="3250,179,3154,227,3151,223,3248,174"/>
+<area shape="rect" id="Node000032" href="$json__symtab__language_8cpp.html" title=" " alt="" coords="3211,225,3413,295"/>
+<area shape="poly" id="edge35_Node000019_Node000032" title=" " alt="" coords="3315,183,3315,225,3309,225,3309,183"/>
+<area shape="rect" id="Node000033" href="$json__interface_8cpp.html" title="JSON Commandline Interface." alt="" coords="3437,233,3637,287"/>
+<area shape="poly" id="edge36_Node000019_Node000033" title=" " alt="" coords="3376,174,3487,230,3485,235,3374,179"/>
+<area shape="rect" id="Node000034" href="$json__parser_8cpp.html" title=" " alt="" coords="3661,233,3861,287"/>
+<area shape="poly" id="edge37_Node000019_Node000034" title=" " alt="" coords="3426,167,3650,223,3676,230,3675,235,3649,228,3425,172"/>
+<area shape="rect" id="Node000035" href="$symtab2gb__parse__options_8cpp.html" title=" " alt="" coords="3885,225,4085,295"/>
+<area shape="poly" id="edge38_Node000019_Node000035" title=" " alt="" coords="3426,153,3635,180,3755,199,3874,223,3885,225,3884,231,3873,228,3754,205,3634,185,3425,158"/>
+<area shape="poly" id="edge29_Node000026_Node000014" title=" " alt="" coords="2731,297,2598,322,2468,341,2249,368,2248,363,2467,336,2597,316,2730,292"/>
+<area shape="rect" id="Node000027" href="$goto__instrument__parse__options_8h.html" title="Command Line Parsing." alt="" coords="2748,343,2959,412"/>
+<area shape="poly" id="edge30_Node000026_Node000027" title=" " alt="" coords="2856,309,2856,342,2851,342,2851,309"/>
+<area shape="rect" id="Node000028" href="$goto__instrument__languages_8cpp.html" title="Language Registration." alt="" coords="2527,460,2729,529"/>
+<area shape="poly" id="edge31_Node000027_Node000028" title=" " alt="" coords="2777,421,2695,462,2693,457,2774,416"/>
+<area shape="rect" id="Node000029" href="$goto__instrument__main_8cpp.html" title="Main Module." alt="" coords="2753,460,2953,529"/>
+<area shape="poly" id="edge32_Node000027_Node000029" title=" " alt="" coords="2856,426,2856,460,2851,460,2851,426"/>
+<area shape="rect" id="Node000030" href="$goto__instrument__parse__options_8cpp.html" title="Main Module." alt="" coords="2977,460,3202,529"/>
+<area shape="poly" id="edge33_Node000027_Node000030" title=" " alt="" coords="2936,416,3022,457,3019,462,2933,420"/>
+<area shape="rect" id="Node000037" href="$statement__list__language_8cpp.html" title="Statement List Language Interface." alt="" coords="5043,225,5255,295"/>
+<area shape="poly" id="edge40_Node000036_Node000037" title=" " alt="" coords="4348,175,4452,189,4540,197,4691,199,4841,201,4929,208,5031,223,5043,225,5042,230,5030,228,4928,213,4841,206,4691,204,4540,202,4451,195,4348,180"/>
+<area shape="rect" id="Node000038" href="$statement__list__parser_8cpp.html" title="Statement List Language Parser." alt="" coords="4807,225,5019,295"/>
+<area shape="poly" id="edge41_Node000036_Node000038" title=" " alt="" coords="4348,175,4474,193,4573,199,4671,205,4795,223,4807,225,4806,230,4794,228,4671,210,4573,204,4473,198,4347,180"/>
+<area shape="rect" id="Node000041" href="$graphml_8cpp.html" title="Read/write graphs as GraphML." alt="" coords="5279,233,5479,287"/>
+<area shape="poly" id="edge44_Node000040_Node000041" title=" " alt="" coords="5461,182,5407,234,5404,230,5458,178"/>
+<area shape="rect" id="Node000042" href="$xml__interface_8cpp.html" title="XML Interface." alt="" coords="5502,233,5725,287"/>
+<area shape="poly" id="edge45_Node000040_Node000042" title=" " alt="" coords="5534,178,5588,230,5585,234,5531,182"/>
+<area shape="rect" id="Node000043" href="$xml__parser_8cpp.html" title=" " alt="" coords="5749,233,5955,287"/>
+<area shape="poly" id="edge46_Node000040_Node000043" title=" " alt="" coords="5590,172,5772,230,5770,235,5589,177"/>
+</map>
